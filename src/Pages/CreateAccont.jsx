@@ -31,7 +31,7 @@ export default function CreateAccount() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0B0B0B] flex flex-col items-center justify-center px-6">
+    <div className="flex min-h-screen flex-col items-center justify-center bg-[#0B0B0B] px-4 py-10 sm:px-6">
       <div className="w-full max-w-md animate-scale-in">
         <div className="flex justify-center items-center gap-2 mb-8">
           <div className="bg-lime-400 w-11 h-11 rounded-xl flex items-center justify-center">
@@ -43,8 +43,8 @@ export default function CreateAccount() {
           </h1>
         </div>
 
-        <div className="relative w-full max-w-md rounded-3xl bg-[#121212] border border-[#2A2A2A] p-4 shadow-2xl">
-          <h2 className="text-4xl font-bold text-white">Create account</h2>
+        <div className="relative w-full max-w-md rounded-2xl border border-[#2A2A2A] bg-[#121212] p-5 shadow-2xl sm:p-6">
+          <h2 className="text-3xl font-bold text-white sm:text-4xl">Create account</h2>
 
           <p className="text-gray-500 mt-2 mb-8">
             Join SkyMart and start shopping

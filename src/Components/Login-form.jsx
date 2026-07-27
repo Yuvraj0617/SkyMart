@@ -21,8 +21,8 @@ export default function LoginForm() {
     }
   }
   return (
-    <div className="flex-1 flex items-center justify-center px-6 py-16 lg:border-l border-[#e4e1e171]">
-      <div className="w-full max-w-md rounded-2xl border-[0.2px] border-[#e4e1e12f] bg-neutral-950 p-10">
+    <div className="flex flex-1 items-center justify-center border-[#e4e1e171] px-5 py-10 sm:px-6 sm:py-16 lg:border-l">
+      <div className="w-full max-w-md rounded-2xl border-[0.2px] border-[#e4e1e12f] bg-neutral-950 p-5 sm:p-8 lg:p-10">
         <h2 className="text-3xl font-medium text-white mb-2">Sign in</h2>
         <p className="text-gray-500 text-[15px] mb-8">Enter your credentials to continue</p>
 

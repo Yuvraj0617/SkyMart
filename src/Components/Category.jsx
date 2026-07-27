@@ -67,16 +67,16 @@ export default function Category() {
   }, [products]);
 
   return (
-    <div className="px-[10vw] pt-[1.5vw] ">
+    <div className="px-4 pt-6 sm:px-6 md:px-10 lg:px-[10vw]">
       <h2 className="text-white text-2xl font-semibold mb-6">Shop by Category</h2>
-      <div className=" grid gap-4 lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {categories.map((category) => {
           const Icon = category.icon;
 
           return (
             <div
               key={category.name}
-              className="bg-white rounded-3xl p-8 text-center shadow hover:shadow-xl transition duration-300"
+              className="bg-white rounded-2xl p-6 text-center shadow hover:shadow-xl transition duration-300 sm:p-8"
             >
               <div className="flex justify-center mb-4">
                 <Icon size={24} className="text-orange-500" strokeWidth={2} />

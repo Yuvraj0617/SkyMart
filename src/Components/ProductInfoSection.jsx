@@ -27,7 +27,7 @@ export default function ProductInfoSection({
       </span>
 
       {/* Title */}
-      <h1 className="mt-5 text-3xl font-extrabold leading-tight sm:text-4xl">
+      <h1 className="mt-5 text-2xl font-extrabold leading-tight sm:text-4xl">
         {product.title}
       </h1>
 
@@ -39,7 +39,7 @@ export default function ProductInfoSection({
       <div className="my-6 h-px bg-[#d8d8d8]" />
 
       {/* Price */}
-      <p className="text-4xl font-extrabold text-[#c8f400]">${product.price}</p>
+      <p className="text-3xl font-extrabold text-[#c8f400] sm:text-4xl">${product.price}</p>
 
       <div className="my-6 h-px bg-[#d8d8d8]" />
 
@@ -75,7 +75,7 @@ export default function ProductInfoSection({
       </div>
 
       {/* Navigation Buttons */}
-      <div className="mt-8 grid grid-cols-2 gap-3">
+      <div className="mt-8 grid grid-cols-1 gap-3 min-[420px]:grid-cols-2">
         <button
           onClick={onPrev}
           disabled={productIndex <= 0}

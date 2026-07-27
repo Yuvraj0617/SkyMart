@@ -36,10 +36,10 @@ export default function CartDrawer({ isOpen, onClose }) {
       />
 
       <aside className="absolute right-0 top-0 flex h-full w-full max-w-[530px] flex-col border-l border-[#333333] bg-[#101010] text-white shadow-2xl">
-        <header className="flex h-[78px] items-center justify-between border-b border-[#393939] px-6">
-          <div className="flex items-center gap-5">
+        <header className="flex h-[72px] items-center justify-between border-b border-[#393939] px-4 sm:h-[78px] sm:px-6">
+          <div className="flex items-center gap-3 sm:gap-5">
             <ShoppingBag size={26} className="text-[#c8f400]" />
-            <h2 className="text-2xl font-bold">Cart</h2>
+            <h2 className="text-xl font-bold sm:text-2xl">Cart</h2>
           </div>
           <button
             aria-label="Close cart"
@@ -50,7 +50,7 @@ export default function CartDrawer({ isOpen, onClose }) {
           </button>
         </header>
 
-        <div className="flex-1 overflow-y-auto px-5 py-5">
+        <div className="flex-1 overflow-y-auto px-4 py-4 sm:px-5 sm:py-5">
           {cartItems.length === 0 ? (
             <div className="flex h-full flex-col items-center justify-center text-center">
               <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#1b1b1b]">
@@ -68,8 +68,8 @@ export default function CartDrawer({ isOpen, onClose }) {
                   key={item.id}
                   className="rounded-2xl border border-[#303030] bg-[#181818] p-4"
                 >
-                  <div className="grid grid-cols-[100px_1fr_auto] gap-5">
-                    <div className="flex h-[100px] w-[100px] items-center justify-center rounded-lg bg-white p-3">
+                  <div className="grid grid-cols-[72px_1fr] gap-3 sm:grid-cols-[100px_1fr_auto] sm:gap-5">
+                    <div className="flex h-[72px] w-[72px] items-center justify-center rounded-lg bg-white p-2 sm:h-[100px] sm:w-[100px] sm:p-3">
                       <img
                         src={item.thumbnail}
                         alt={item.title}
@@ -78,11 +78,11 @@ export default function CartDrawer({ isOpen, onClose }) {
                     </div>
 
                     <div className="min-w-0">
-                      <h3 className="truncate text-xl font-bold text-white">
+                      <h3 className="line-clamp-2 text-base font-bold text-white sm:truncate sm:text-xl">
                         {item.title}
                       </h3>
 
-                      <div className="mt-10 inline-flex h-9 items-center rounded-full border border-[#242424] bg-[#090909]">
+                      <div className="mt-4 inline-flex h-9 items-center rounded-full border border-[#242424] bg-[#090909] sm:mt-10">
                         <button
                           aria-label={`Decrease ${item.title} quantity`}
                           onClick={() => updateQuantity(item.id, item.quantity - 1)}
@@ -103,7 +103,7 @@ export default function CartDrawer({ isOpen, onClose }) {
                       </div>
                     </div>
 
-                    <div className="flex flex-col items-end justify-between">
+                    <div className="col-span-2 flex items-center justify-between sm:col-span-1 sm:flex-col sm:items-end">
                       <button
                         aria-label={`Remove ${item.title}`}
                         onClick={() => removeFromCart(item.id)}
@@ -128,15 +128,15 @@ export default function CartDrawer({ isOpen, onClose }) {
           )}
         </div>
 
-        <footer className="border-t border-[#d8d8d8] px-6 py-7">
+        <footer className="border-t border-[#d8d8d8] px-4 py-5 sm:px-6 sm:py-7">
           <div className="mb-5 flex items-center justify-between">
-            <p className="text-2xl font-semibold">Total</p>
-            <p className="text-2xl font-extrabold">${cartTotal.toFixed(2)}</p>
+            <p className="text-xl font-semibold sm:text-2xl">Total</p>
+            <p className="text-xl font-extrabold sm:text-2xl">${cartTotal.toFixed(2)}</p>
           </div>
 
           <button
             onClick={handleCheckout}
-            className="h-[60px] w-full rounded-full bg-[#c8f400] text-xl font-bold text-black transition hover:bg-lime-300 disabled:cursor-not-allowed disabled:opacity-60"
+            className="h-13 w-full rounded-full bg-[#c8f400] text-lg font-bold text-black transition hover:bg-lime-300 disabled:cursor-not-allowed disabled:opacity-60 sm:h-[60px] sm:text-xl"
             disabled={cartItems.length === 0}
           >
             Checkout -&gt;

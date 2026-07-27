@@ -6,7 +6,7 @@ import { CartContext } from '../Context/Cart'
 const StatCards = () => {
    const { cartCount, cartTotal } = useContext(CartContext);
     return (
-        <div className='px-[10vw] pt-[1.5vw] grid  gap-4 lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1'>
+        <div className='grid gap-4 px-4 pt-4 sm:px-6 md:grid-cols-2 md:px-10 lg:grid-cols-4 lg:px-[10vw]'>
 
             <div className='bg-[#0d0d0d] border-[0.1px] border-[#ffffff] rounded-2xl p-5 flex items-center gap-4'>
                 <div className='w-11 h-11 bg-[#2a2a1a] rounded-xl flex items-center justify-center'>

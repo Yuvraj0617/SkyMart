@@ -6,18 +6,18 @@ export default function ProductBox({
   products,
 }) {
   return (
-    <div className="bg-white rounded-3xl p-6  border border-neutral-200 shadow-sm">
+    <div className="bg-white rounded-2xl border border-neutral-200 p-4 shadow-sm sm:p-6">
       {/* Header */}
 
-      <div className="flex justify-between items-center mb-6">
-        <h2 className="font-bold text-2xl flex items-center gap-2">
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <h2 className="flex items-center gap-2 text-xl font-bold sm:text-2xl">
           <span >{icon}</span>
           {title}
         </h2>
 
         <Link to="/shop">
         <button 
-        className="text-lime-500 hover:text-lime-600">
+        className="whitespace-nowrap text-lime-500 hover:text-lime-600">
           See all →
         </button>
         </Link>

@@ -26,23 +26,23 @@ export default function ProductCard({ product }) {
   return (
     <div
       onClick={() => navigate(`/products/${product.id}`)}
-      className="w-full cursor-pointer flex items-center justify-between border border-neutral-200 rounded-2xl p-4 hover:shadow-md transition"
+      className="flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border border-neutral-200 p-3 transition hover:shadow-md sm:p-4"
     >
-      <div className="flex items-center gap-4">
+      <div className="flex min-w-0 items-center gap-3 sm:gap-4">
         <img
           src={product.thumbnail}
           alt={product.title}
-          className="w-12 h-12 object-cover rounded"
+          className="h-12 w-12 shrink-0 rounded object-cover"
         />
 
-        <p className="text-[#c8f400] font-semibold text-lg">
+        <p className="truncate text-base font-semibold text-[#c8f400] sm:text-lg">
           ${product.price}
         </p>
       </div>
 
       <button
         onClick={handleAddToCart}
-        className="w-11 h-11 rounded-xl bg-[#f4f8d4] flex items-center justify-center hover:bg-[#c8f400] transition"
+        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#f4f8d4] transition hover:bg-[#c8f400]"
       >
         <ShoppingBag
           size={18}

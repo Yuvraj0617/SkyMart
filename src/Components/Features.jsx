@@ -19,7 +19,7 @@ export default function Features() {
         }
     ]
   return (
-    <div className="px-[10vw] pt-[1.5vw] grid gap-4 lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 mb-15">
+    <div className="mb-15 grid gap-4 px-4 pt-6 sm:px-6 md:grid-cols-2 md:px-10 lg:grid-cols-3 lg:px-[10vw]">
       {
         features.map((feature) => (
             <div key={feature.title} className="bg-[#0d0d0d] border-[0.1px]  border-[#ffffff] rounded-2xl p-5 flex items-center gap-4">
